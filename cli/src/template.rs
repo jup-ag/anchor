@@ -605,7 +605,7 @@ solana-sdk-ids = "3"
 litesvm = "0.10.0"
 solana-message = "3.0.1"
 solana-transaction = "3.0.2"
-solana-signer = "3.0.0"
+solana-signer = "3.0.1"
 solana-keypair = "3.0.1"
 "#
         }
@@ -1615,8 +1615,8 @@ rust-version = "{ANCHOR_MSRV}"
 [dependencies]
 anchor-client = "{VERSION}"
 {name} = {{ version = "0.1.0", path = "../programs/{name}" }}
-solana-keypair = "3.0.0"
-solana-pubkey = "3.0.0"
+solana-keypair = "3.1.2"
+solana-pubkey = "4.2.0"
 solana-sdk-ids = "3"
 solana-signer = "3"
 "#
@@ -1636,8 +1636,8 @@ rust-version = "{ANCHOR_MSRV}"
 # Once anchor-client v2 is published to crates.io, swap to: anchor-client = "{ANCHOR_V2_TEMPLATE_VERSION}"
 anchor-client = {{ git = "https://github.com/solana-foundation/anchor.git", branch = "anchor-next" }}
 {name} = {{ version = "0.1.0", path = "../programs/{name}" }}
-solana-keypair = "3.0.0"
-solana-pubkey = "3.0.0"
+solana-keypair = "3.1.2"
+solana-pubkey = "4.2.0"
 solana-sdk-ids = "3"
 solana-signer = "3"
 "#
